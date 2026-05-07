@@ -1,0 +1,6 @@
+forge-std/=lib/forge-std/src/
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+permit2/=lib/permit2/
+infinity-core/=lib/infinity-core/
+infinity-periphery/=lib/infinity-periphery/
+infinity-hooks-template/=lib/infinity-hooks-template/
